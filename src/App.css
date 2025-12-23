@@ -1,0 +1,8 @@
+.app-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  margin-top: 50px;
+}
